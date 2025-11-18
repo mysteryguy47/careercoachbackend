@@ -13,8 +13,9 @@ beautifulsoup4
 selenium
 webdriver-manager
 numpy
-youtubesearchpython
+youtube-search-python
 scikit-learn
 google-generativeai
 gunicorn
+
 
